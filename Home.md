@@ -10,10 +10,9 @@ Following are the functions you have to create in Lambda
 
 You can use following tags for your instances:
 
-`````Name		          – Any aws supported name
-    CreateAmiBackup               - ['y', 'yes', 't', 'true', '1']
+`````Name		          – Any aws supported name\n
+CreateAmiBackup               - ['y', 'yes', 't', 'true', '1']
 AmiBackupDates	          - [1-31]/Daily/[sun-sat]/[Sunday-Saturday]
-
 BackupWindowUTC	          - [0-23]
 ExcludeDevices (optional)	  - /dev/sd[b-z]
 TransferAmi (optional)	  -  Future option`````
