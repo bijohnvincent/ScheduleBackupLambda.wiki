@@ -1,4 +1,4 @@
-Welcome to the ScheduleBackupLambda Project!
+# Schedule AWS Backups using Lambda
 
 AWS is not providing any option to schedule AMI of EBS snapshot. So we have to run a server for scheduling regular EBS snapshot and AMIs scripts. AWS Lambda gives option to save our function on AWS itself and CloudWatch has an option to schedule the functions. In this project, I am trying to leverage both and achieve a perfect solution for backup using AWS native services with $0 cost !!!
 
