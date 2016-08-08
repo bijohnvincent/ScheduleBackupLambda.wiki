@@ -10,17 +10,17 @@ Following are the functions you have to create in Lambda
 
 You can use following tags for your instances:
 
-_Name		          – Any aws supported name  _
-_CreateAmiBackup               - ['y', 'yes', 't', 'true', '1']  _
-_AmiBackupDates	          - [1-31]/Daily/[sun-sat]/[Sunday-Saturday]  _
-_BackupWindowUTC	          - [0-23]_
-_ExcludeDevices (optional)	  - /dev/sd[b-z]  _
-_TransferAmi (optional)	  -  Future option_
+* Name		          – Any aws supported name 
+* CreateAmiBackup               - ['y', 'yes', 't', 'true', '1']
+* AmiBackupDates	          - [1-31]/Daily/[sun-sat]/[Sunday-Saturday]
+* BackupWindowUTC	          - [0-23]
+* ExcludeDevices (optional)	  - /dev/sd[b-z]
+* TransferAmi (optional)	  -  Future option
 
 
 You can use following tags for your EBS volumes:  
 
-_BackupWindowUTC - [0-23]_
-_SnapshotRetentionDays - Any integer_
+* BackupWindowUTC - [0-23]
+* SnapshotRetentionDays - Any integer
 
 Schedule AmiBackup and EbsBackup hourly and retention functions weekly.
