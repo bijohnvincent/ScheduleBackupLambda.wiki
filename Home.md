@@ -14,15 +14,15 @@ AWS is not providing any option to schedule AMI or EBS snapshot. So we have to r
 * CreateAmiBackup                 - ['y', 'yes', 't', 'true', '1']
 * AmiBackupDates	          - [1-31]/Daily/[sun-sat]/[Sunday-Saturday]
 * BackupWindowUTC	          - [0-23]
-* AmiRetentionDays                - Any integer
+* AmiRetentionDays (optional)     - Any integer
 * ExcludeDevices (optional)	  - /dev/sd[b-z]
 * TransferAmi (optional)	  -  Future option
 
 
 ### You can use following tags for your EBS volumes:  
 
-* Name	                - Any AWS supported name 
-* BackupWindowUTC       - [0-23]
-* SnapshotRetentionDays - Any integer
+* Name	                          - Any AWS supported name 
+* BackupWindowUTC                 - [0-23]
+* SnapshotRetentionDays(optional) - Any integer
 
 Schedule AmiBackup and EbsBackup hourly and retention functions weekly.
